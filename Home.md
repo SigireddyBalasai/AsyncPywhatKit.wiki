@@ -2,7 +2,7 @@
 AsyncPywhatKit is a Python Library for scheduling and sending WhatsApp messages with various other functions like playing a video on YouTube, Converting an image to ASCII art, Converting a string to an image with Hand Written Characters etc.
 
 ## Installing 
-`pip3 install PyWhatKit`
+`pip3 install AsyncPywhatKit`
 
 ## Building from Source
 You can build AsyncPywhatKit from source to get the latest unreleased features.
