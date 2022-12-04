@@ -23,7 +23,8 @@ By default, the output is stored in `pywhatkit_asciiart.txt`, but you can change
 import asyncio
 import AsyncPywhatKit
 async def main():
-    await AsyncPywhatKit.image_to_ascii_art("Example.png", "filename")
+    image = await AsyncPywhatKit.image_to_ascii_art("Example.png", "filename")
+    print(image)
 loop = asyncio.get_event_loop()
 loop.run_until_complete(main())
 ```
